@@ -22,7 +22,7 @@ jobs:
       # with sigstore/fulcio when running outside of PRs.
       id-token: write
 
-    uses: rwunderer/renovate/.github/workflows/reusable-docker-publish.yml@4beefbb8757fddc5e8e6ceebc1122c5a43b6d7df # main
+    uses: rwunderer/renovate/.github/workflows/reusable-docker-publish.yml@688e4e7bacbbe7e81b85d6befa828bfa609ffbdf # main
     with:
       target: smarthome-metrics
       docker-file: ./build/package/Dockerfile
