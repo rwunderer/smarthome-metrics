@@ -28,7 +28,7 @@ COPY examples/config.yaml /conf
 #--------
 FROM --platform=${BUILDPLATFORM:-linux/amd64} gcr.io/distroless/static:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5 AS smarthome-metrics
 
-LABEL version=0.6.28
+LABEL version=0.6.29
 
 ENV CONFIG_FILE=/conf/config.yaml
 
